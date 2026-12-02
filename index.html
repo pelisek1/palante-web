@@ -860,7 +860,7 @@ footer .hand{font-size:24px}
   "vysledekCta": "Začni zdarma",
   "vysledekZnovu": "Zkusit znovu",
   "emailChyba": "Zkontroluj prosím e-mail. Chybí v něm zavináč nebo doména.",
-  "emailOk": "¡Genial{jmeno}! Lekce 1 ti právě letí do schránky. Kdyby do pár minut nedorazila, mrkni do spamu nebo do záložky Promoakce.",
+  "emailOk": "¡Genial{jmeno}! Lekce 1 ti právě letí do schránky. Kdyby do pár minut nedorazila, mrkni do spamu nebo do záložky Promoakce. Nechceš čekat? Začni hned:",
   "emailZatim": "¡Genial{jmeno}! Rozesílání e-mailů právě zapojujeme. Nečekej a začni hned tady:",
   "emailChybaOdeslani": "Něco se pokazilo při odesílání. Zkus to prosím za chvilku znovu, nebo začni rovnou tady:"
  }
@@ -943,7 +943,7 @@ footer .hand{font-size:24px}
     if(!ML){hotovo(f(U.emailZatim,j),true);return}
     var d=new URLSearchParams();d.append('fields[email]',em.value.trim());d.append('fields[name]',n);d.append('ml-submit','1');d.append('anticsrf','true');
     var btn=this.querySelector('button');btn.disabled=true;
-    fetch(ML,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(r){if(r&&r.success)hotovo(f(U.emailOk,j));else throw 0})
+    fetch(ML,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(r){if(r&&r.success)hotovo(f(U.emailOk,j),true);else throw 0})
       .catch(function(){btn.disabled=false;hotovo(U.emailChybaOdeslani,true)});
   });
 
