@@ -181,7 +181,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         $('coMas').textContent='Koupil(a) jsi: '+d.polozky.join(', ')+'.';
         $('stahnout').href=d.stahnout; $('doklad').href=d.doklad; $('kam').textContent=d.email; ukaz('hotovo');
       }else if(d.stav==='CANCELLED'){
-        var p0=(d.polozky&&d.polozky[0])||'';if(p0.indexOf('Audiokurz')===0)$('znovu').href='objednavka.html?produkt=audiokurz';else if(p0.indexOf('Balíček')===0)$('znovu').href='objednavka.html?produkt=balicek';
+        var p0=(d.polozky&&d.polozky[0])||'';if(p0.indexOf('Audiokurz')===0)$('znovu').href='objednavka.html?produkt='+(p0.indexOf('všechny tři')>0?'audiokomplet':p0.indexOf('díl 3')>0?'audiokurztri':p0.indexOf('díl 2')>0?'audiokurzdva':'audiokurz');else if(p0.indexOf('Balíček')===0)$('znovu').href='objednavka.html?produkt=balicek';
         ukaz('zruseno');
       }else if(d.stav){
         if(pokus>4)$('prevod').hidden=false;

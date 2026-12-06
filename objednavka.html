@@ -158,7 +158,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
             <div class="upgrade" id="upgradeBox">
               <b id="upgradeTit">Nebo vezmi rovnou všechno za 590 Kč</b>
-              <p id="upgradeText">K e-booku a 100 frázím do uší přidáme i audiokurz Španělsky do uší: 20 lekcí, 4 hodiny 19 minut, úroveň A1 až A2. Zvlášť by všechno stálo 688 Kč, v balíčku ušetříš 98 Kč.</p>
+              <p id="upgradeText">K e-booku a 100 frázím do uší přidáme i první díl audiokurzu Španělsky do uší: 20 lekcí, 4 hodiny 23 minut, od úplných základů. Zvlášť by všechno stálo 688 Kč, v balíčku ušetříš 98 Kč.</p>
               <button class="btn ghost" type="button" id="upgrade">Chci balíček za 590 Kč</button>
             </div>
 
@@ -178,7 +178,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           </div>
           <div class="zaruka">
             <div class="razitko" aria-hidden="true">Zkus<br>zdarma</div>
-            <p><b>Nejdřív si to vyzkoušej.</b> 5 lekcí zdarma, ukázky e-booku, první lekce audiokurzu i členství na zkoušku jsou zdarma, ať víš, do čeho jdeš.</p>
+            <p><b>Nejdřív si to vyzkoušej.</b> 5 lekcí zdarma, ukázky e-booku, ukázkové lekce audiokurzu i členství na zkoušku jsou zdarma, ať víš, do čeho jdeš.</p>
           </div>
         </aside>
       </div>
@@ -253,10 +253,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   var OBCHOD='https://palante-obchod.palante.workers.dev';
   var C={ebook:199,bump:99,pulrok:1950,mesic:390};
   // Druhý produkt na stejné stránce: objednavka.html?produkt=audiokurz
-  var PRODUKTY={audiokurz:{cena:390,hand:'Španělština do sluchátek',h1:'Audiokurz Španělsky do uší',lead:'20 lekcí ke stažení: MP3 a tahák v PDF ke každé lekci. Stáhneš hned po zaplacení.',obal:'Španělsky do uší',nazev:'Audiokurz Španělsky do uší',body:['20 audiolekcí, dohromady 4 hodiny 19 minut, úroveň A1 až A2','Příběh na pokračování z Málagy, odpovídáš nahlas','Ke každé lekci tahák v PDF'],radek:'Audiokurz, 20 lekcí MP3 + PDF'},balicek:{cena:590,hand:'Všechno na poslech i do kapsy',h1:'Balíček: e-book, 100 frází do uší a audiokurz',lead:'Tři produkty v jednom: zvlášť by stály 688 Kč. Stáhneš hned po zaplacení.',obal:'Balíček',nazev:'Balíček Pa\'lante!',body:['E-book 100 frází na dovolenou se 100 nahrávkami (199 Kč)','100 frází do uší, 19 minut MP3 (99 Kč)','Audiokurz Španělsky do uší, 20 lekcí A1 až A2 (390 Kč)'],radek:'Balíček: e-book, 100 frází do uší, audiokurz'}};
+  var PRODUKTY={audiokurz:{cena:390,hand:'Španělština do sluchátek',h1:'Audiokurz Španělsky do uší, díl 1',lead:'20 lekcí ke stažení: MP3 a tahák v PDF ke každé lekci. Stáhneš hned po zaplacení.',obal:'Španělsky do uší 1',nazev:'Audiokurz Španělsky do uší, díl 1 (A1)',body:['20 audiolekcí, dohromady 4 hodiny 23 minut, od úplných základů','Příběh na pokračování z Málagy, odpovídáš nahlas','Ke každé lekci tahák v PDF'],radek:'Audiokurz, díl 1: 20 lekcí MP3 + PDF'},audiokurzdva:{cena:390,hand:'Španělština do sluchátek',h1:'Audiokurz Španělsky do uší, díl 2',lead:'20 lekcí ke stažení: MP3 a tahák v PDF ke každé lekci. Stáhneš hned po zaplacení.',obal:'Španělsky do uší 2',nazev:'Audiokurz Španělsky do uší, díl 2 (A2)',body:['20 audiolekcí, dohromady 3 hodiny 32 minut, úroveň A2','Minulý čas, plány, rady, nákupy a smlouvání','Ke každé lekci tahák v PDF'],radek:'Audiokurz, díl 2: 20 lekcí MP3 + PDF'},audiokurztri:{cena:390,hand:'Španělština do sluchátek',h1:'Audiokurz Španělsky do uší, díl 3',lead:'20 lekcí ke stažení: MP3 a tahák v PDF ke každé lekci. Stáhneš hned po zaplacení.',obal:'Španělsky do uší 3',nazev:'Audiokurz Španělsky do uší, díl 3 (B1)',body:['20 audiolekcí, úroveň B1','Názory, přání, kdyby a vyprávění delších příběhů','Ke každé lekci tahák v PDF'],radek:'Audiokurz, díl 3: 20 lekcí MP3 + PDF'},audiokomplet:{cena:990,hand:'Od nuly po B1 do sluchátek',h1:'Audiokurz Španělsky do uší, všechny tři díly',lead:'60 lekcí ke stažení: MP3 a tahák v PDF ke každé lekci. Zvlášť by díly stály 1 170 Kč. Stáhneš hned po zaplacení.',obal:'Španělsky do uší 1–3',nazev:'Audiokurz Španělsky do uší, díly 1 až 3',body:['60 audiolekcí od úplných základů po B1','Díl 1 (A1), díl 2 (A2) a díl 3 (B1), jeden příběh z Málagy','Ke každé lekci tahák v PDF'],radek:'Audiokurz, díly 1 až 3: 60 lekcí MP3 + PDF'},balicek:{cena:590,hand:'Všechno na poslech i do kapsy',h1:'Balíček: e-book, 100 frází do uší a audiokurz',lead:'Tři produkty v jednom: zvlášť by stály 688 Kč. Stáhneš hned po zaplacení.',obal:'Balíček',nazev:'Balíček Pa\'lante!',body:['E-book 100 frází na dovolenou se 100 nahrávkami (199 Kč)','100 frází do uší, 19 minut MP3 (99 Kč)','Audiokurz Španělsky do uší, díl 1: 20 lekcí od úplných základů (390 Kč)'],radek:'Balíček: e-book, 100 frází do uší, audiokurz'}};
   var produkt=(location.search.match(/[?&]produkt=([a-z]+)/)||[])[1];
   if(!PRODUKTY[produkt])produkt='ebook';
+  // Díl 3 a všechny tři díly: prodej se zapne, až bude díl 3 hotový (stačí přepsat BRZY_DIL3 na false)
+  var BRZY_DIL3=true;if(BRZY_DIL3&&(produkt==='audiokurztri'||produkt==='audiokomplet')){location.replace('produkty/audiokurz.html#b1');return}
   // Balíček se nenabízí v ceníku, jen jako doprodej tady v objednávce e-booku nebo audiokurzu.
+  // U dílu 2 nebo 3 nabízíme všechny tři díly za 990 Kč (zvlášť 1 170 Kč).
+  var upgradeCil='balicek';
+  if(!BRZY_DIL3&&(produkt==='audiokurzdva'||produkt==='audiokurztri')){upgradeCil='audiokomplet';$('upgradeTit').textContent='Vezmi všechny tři díly za 990 Kč';
+    $('upgradeText').textContent='Ke svému dílu dostaneš i zbylé dva: 60 lekcí od úplných základů po B1. Zvlášť by tři díly stály 1 170 Kč, ušetříš 180 Kč.';$('upgrade').textContent='Chci všechny tři díly za 990 Kč'}
   if(produkt==='audiokurz'){$('upgradeTit').textContent='Přidej e-book a 100 frází do uší jen za 200 Kč navíc';
     $('upgradeText').textContent='V balíčku za 590 Kč dostaneš k audiokurzu i e-book 100 frází na dovolenou se 100 nahrávkami a 100 frází do uší na poslech. Zvlášť by všechno stálo 688 Kč, ušetříš 98 Kč.'}
   function nastavProdukt(){if(produkt==='ebook')return;var P=PRODUKTY[produkt];C.ebook=P.cena;
@@ -264,7 +270,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     $('pObal').innerHTML='<small>¡Pa\'lante!</small>'+P.obal;$('pNazev').textContent=P.nazev;
     $('pBody').innerHTML='';P.body.forEach(function(t){var li=document.createElement('li');li.textContent=t;$('pBody').appendChild(li)});
     $('pRadek').textContent=P.radek;$('pCena').textContent=kc(P.cena);if($('bumpBox'))$('bumpBox').remove();
-    if(produkt==='balicek'&&$('upgradeBox'))$('upgradeBox').remove();
+    if((produkt==='balicek'||produkt==='audiokomplet'||(BRZY_DIL3&&produkt==='audiokurzdva'))&&$('upgradeBox'))$('upgradeBox').remove();
     document.title=P.h1+' · objednávka · Pa\'lante!'}
   nastavProdukt();
   if(OBCHOD){$('proto').remove();$('protoPata').textContent="Pa'lante! · "}
@@ -290,8 +296,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   }
   if($('bump'))$('bump').addEventListener('change',prepocet);
   if($('upgrade'))$('upgrade').addEventListener('click',function(){
-    produkt='balicek';nastavProdukt();prepocet();
-    try{history.replaceState(null,'',location.pathname+'?produkt=balicek')}catch(e){}
+    produkt=upgradeCil;nastavProdukt();prepocet();
+    try{history.replaceState(null,'',location.pathname+'?produkt='+upgradeCil)}catch(e){}
     $('h1').scrollIntoView({behavior:'smooth'});
   });
   $('formular').addEventListener('submit',function(e){
