@@ -332,6 +332,7 @@ footer .hand{font-size:24px}
 .pfoto{margin:0;background:var(--card);padding:10px 10px 36px;box-shadow:0 10px 22px rgba(60,40,10,.18);transform:rotate(1.5deg);position:relative;max-width:300px}
 .pfoto img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .pfoto figcaption{font-family:var(--hand);font-size:20px;position:absolute;left:12px;bottom:6px}
+.kurz-form{scroll-margin-top:96px;max-width:420px;margin:18px 0 26px;padding:18px 20px 20px;background:var(--paper);border-radius:6px;box-shadow:inset 0 0 0 2px var(--red)}.kurz-form .btn{align-self:flex-start;margin-top:6px}
 .prod .ph1{font-family:var(--display);font-size:clamp(28px,4vw,36px);font-weight:800;line-height:1.05;letter-spacing:-.025em;margin:0}
 </style>
 <style>
@@ -366,6 +367,14 @@ footer .hand{font-size:24px}
             <h1 class="ph1">Kurz španělštiny zdarma: na dovolenou za 5 dní</h1>
             <p class="tag">Zdarma <small>· stačí e-mail</small></p>
             <p>Pro úplné začátky: zjistíš, jestli tě náš styl baví. Už něco umíš? <a href="/#zacni">Vyzkoušej rovnou členství od své úrovně.</a></p>
+            <form id="signup" class="kurz-form" novalidate>
+              <label for="name">Komu to posíláme?</label>
+              <input type="text" id="name" placeholder="Jméno" autocomplete="given-name">
+              <label for="email">Na jakou adresu?</label>
+              <input type="email" id="email" placeholder="ty@email.cz" autocomplete="email" required>
+              <button class="btn" type="submit">Chci 5 lekcí zdarma</button>
+              <p class="form-note" id="formnote">Žádný spam. Odhlásit se můžeš jedním kliknutím v každém e-mailu. Víc v <a href="/ochrana-osobnich-udaju.html" style="color:inherit">ochraně údajů</a>.</p>
+            </form>
             <h4>Co v tom je</h4>
             <ul><li>5 e-mailů, každé ráno jeden, jako pohled z Málagy</li><li>Každý je krátká lekce na 10 minut</li><li>30 nejdůležitějších frází s nahrávkou</li><li>Tahák 30 frází do mobilu</li></ul>
             <h4>Co tím získáš</h4>
@@ -376,7 +385,7 @@ footer .hand{font-size:24px}
             <p><a href="/kurz/den-1.html">Podívej se, jak vypadá lekce 1 →</a></p>
             <h4>Rozdíl proti e-booku</h4>
             <p>5 lekcí zdarma je ochutnávka: 30 frází. E-book jich má 100 v deseti situacích, ke každé výslovnost a tip, k tomu scénky a bonusy. A zůstane ti navždy v PDF.</p>
-            <a class="btn ghost" href="/#zdarma">Chci 5 lekcí zdarma</a>
+            <a class="btn ghost" href="#signup">Chci 5 lekcí zdarma</a>
           </div>
         </article>
   <div class="dalsi"><h2>Další produkty</h2><ul><li><a href="ebook.html">E-book 100 frází na dovolenou</a></li><li><a href="clenstvi.html">Členství Pa&#x27;lante!</a></li><li><a href="100-frazi-do-usi.html">100 frází do uší</a></li><li><a href="audiokurz.html">Audiokurz Španělsky do uší</a></li></ul></div>
@@ -386,6 +395,23 @@ footer .hand{font-size:24px}
   <span class="hand">Hecho con cariño en Chequia</span>
 </div><div class="wrap platby" style="margin-top:18px;display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:14px;font-size:13px"><span class="karty" style="display:inline-flex;gap:8px;padding:0;margin:0;border:0;background:none"><span class="karta" title="Visa" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:34px;padding:0;margin:0;flex:none;background:#fff;border-radius:6px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"><svg viewBox="0 8 24 8" width="40" height="13" style="display:block;width:40px;height:13px;flex:none" aria-hidden="true"><path fill="#1A1F71" d="M9.112 8.262L5.97 15.758H3.92L2.374 9.775c-.094-.368-.175-.503-.461-.658C1.447 8.864.677 8.627 0 8.479l.046-.217h3.3a.904.904 0 01.894.764l.817 4.338 2.018-5.102zm8.033 5.049c.008-1.979-2.736-2.088-2.717-2.972.006-.269.262-.555.822-.628a3.66 3.66 0 011.913.336l.34-1.59a5.207 5.207 0 00-1.814-.333c-1.917 0-3.266 1.02-3.278 2.479-.012 1.079.963 1.68 1.698 2.04.756.367 1.01.603 1.006.931-.005.504-.602.725-1.16.734-.975.015-1.54-.263-1.992-.473l-.351 1.642c.453.208 1.289.39 2.156.398 2.037 0 3.37-1.006 3.377-2.564m5.061 2.447H24l-1.565-7.496h-1.656a.883.883 0 00-.826.55l-2.909 6.946h2.036l.405-1.12h2.488zm-2.163-2.656l1.02-2.815.588 2.815zm-8.16-4.84l-1.603 7.496H8.34l1.605-7.496z"/></svg><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Visa</span></span><span class="karta" title="Mastercard" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:34px;padding:0;margin:0;flex:none;background:#fff;border-radius:6px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"><svg viewBox="0 0 38 24" width="34" height="22" style="display:block;width:34px;height:22px;flex:none" aria-hidden="true"><circle cx="13" cy="12" r="9" fill="#EB001B"/><circle cx="25" cy="12" r="9" fill="#F79E1B"/><path fill="#FF5F00" d="M19 5.29a9 9 0 0 1 0 13.42 9 9 0 0 1 0-13.42z"/></svg><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Mastercard</span></span></span><span>Platby kartou a převodem zajišťuje platební brána <a href="https://www.comgate.eu/cs/platebni-brana" target="_blank" rel="noopener" style="color:inherit">Comgate</a> · <a href="/platba.html" style="color:inherit">Platba a doručení</a></span></div>
 </footer>
+<script>
+(function(){
+  var f=document.getElementById('signup');if(!f)return;
+  var q=new URLSearchParams(location.search),c=function(s){return (s||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,30)};
+  var zdroj=['kurz',c(q.get('utm_source')),c(q.get('utm_content')),c(q.get('z'))].filter(Boolean).join('-');
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();var em=document.getElementById('email'),note=document.getElementById('formnote'),btn=f.querySelector('button');
+    function hotovo(text){note.className='ok-msg';note.textContent=text+' ';var l=document.createElement('a');l.href='/kurz/den-1.html';l.textContent='Lekce 1 →';l.style.color='inherit';note.appendChild(l)}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value)){note.className='form-note';note.textContent='Zkontroluj prosím e-mail, něco v něm chybí.';em.focus();return}
+    var d=new URLSearchParams();d.append('fields[email]',em.value.trim());d.append('fields[name]',document.getElementById('name').value.trim());d.append('fields[zdroj]',zdroj);d.append('ml-submit','1');d.append('anticsrf','true');
+    btn.disabled=true;
+    fetch('https://assets.mailerlite.com/jsonp/2781487/forms/203670046615012518/subscribe',{method:'POST',body:d}).then(function(r){return r.json()})
+      .then(function(r){if(r&&r.success)hotovo('Hotovo! První lekce ti přijde do pár minut. Když ji nenajdeš, mrkni do složky Hromadné, Newslettery nebo Spam. Můžeš začít hned:');else throw 0})
+      .catch(function(){btn.disabled=false;hotovo('Odeslání se nepovedlo. Zkus to prosím znovu za chvíli. Mezitím můžeš začít tady:')});
+  });
+})();
+</script>
 <script>(function(){var h=document.querySelector('.shead'),b=h&&h.querySelector('.shead-menu');if(!b)return;
 b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)})})();</script>
 <script>if(!/[?&](t|obj|e)=/.test(location.search)){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon',"{\"token\": \"44f157cb21ff4221b1933a1c4a5adaaa\"}");document.body.appendChild(s)}</script>
